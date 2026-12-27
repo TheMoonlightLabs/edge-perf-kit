@@ -1,0 +1,24 @@
+{
+  "name": "edge-perf-kit",
+  "version": "0.1.0",
+  "description": "Zero-dependency Cloudflare Workers micro-benchmark runner and optimization toolkit",
+  "type": "module",
+  "main": "bench.mjs",
+  "bin": {
+    "edge-perf-bench": "./bench.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs",
+    "check": "node --check bench.mjs && node --check test.mjs"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "benchmarking",
+    "performance",
+    "profiling",
+    "latency",
+    "edge"
+  ],
+  "author": "TheMoonlightLabs",
+  "license": "MIT"
+}
